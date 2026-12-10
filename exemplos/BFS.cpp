@@ -18,9 +18,5 @@ int main() {
     // busca em largura partindo do nodo 1
     bfs(grafo, 1);
 
-    // poderíamos fazer o BFS partindo de várias origens também
-    // isso recebe o nome de Multi-Source BFS
-    // e a única diferença é que... Partimos de várias origens kk
-
     return 0;
 }
