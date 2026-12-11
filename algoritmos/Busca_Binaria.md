@@ -17,10 +17,10 @@ Mas e para um tempo menor? Se 5 minutos for o mais rápido que consegue
 então é óbvio que para qualquer tempo inferior não conseguirá.
 Vamos supor que temos um vetor em que cada posição representa
 um minuto, logo:
-||||||||||||
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|**minuto**|0|1|2|3|4|5|6|7|...|inf
-|**consegue?**|false|false|false|false|false|true|true|true|...|true|
+|           |       |       |       |       |       |      |      |      |     |      |
+|-----------|-------|-------|-------|-------|-------|------|------|------|-----|------|
+|   **minuto**  |   0   |   1   |   2   |   3   |   4   |   5  |   6  |   7  | ... |  inf |
+| **consegue?** | false | false | false | false | false | true | true | true | ... | true |
 
 Perceba que este vetor é ordenado pois temos $false$, $false$, ..., $false$, $true$, $true$, ..., $true$ e em espaços ordenados podemos fazer um ótimo uso de divisão e conquista!
 
